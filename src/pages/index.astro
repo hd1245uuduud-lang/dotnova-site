@@ -1,135 +1,34 @@
 ---
-const sectors = [
-  ['Agentic novel', 'Long-form fiction with memory of plot, characters, voice and continuity across hundreds of pages.'],
-  ['Agentic manhwa', 'Serialised visual storytelling: story, panels, art direction and consistency episode after episode.'],
-  ['Agentic long video', 'Long-form video planned, scripted, edited and kept coherent from first scene to final cut.'],
-  ['Agentic game', 'Playable worlds, characters, quests and systems that respond to how you play.'],
-  ['Agentic long memory', 'Memory that lasts: context, preferences and history recalled accurately over months and years.'],
-  ['Agentic chat', 'Conversations that understand context, remember what matters and follow through.'],
-  ['Agentic browser', 'Research, compare and complete tasks on the web with you in control.'],
-  ['Agentic computer', 'Help across your files, apps and desktop, step by visible step.'],
-  ['Agentic voice', 'Speak naturally. Dotnova listens, acts and reports back clearly.'],
-  ['Agentic meetings', 'Prepare, take notes, capture decisions and turn them into next actions.'],
-  ['Agentic email', 'Draft, organise and prioritise messages without losing your voice.'],
-  ['Agentic editor', 'Writing and documents that revise themselves with your guidance.'],
-  ['Agentic coding', 'Plan, build, test and explain software alongside you.'],
-  ['Agentic media', 'Create and adapt images, audio and video for real projects.'],
-  ['Agentic research', 'Gather sources, check claims and present findings you can trust.'],
-  ['Agentic automation', 'Connect routine work into reliable flows that save hours.'],
-  ['Agentic education', 'Learn at your pace with a tutor that practises with you.'],
-  ['Agentic business', 'Support for operations, customers, documents and decisions.'],
-  ['Agentic communication', 'Clearer messages across teams, channels and languages.'],
-  ['Agentic design', 'Layouts, interfaces and brand work explored, critiqued and refined with you.'],
-  ['Agentic data', 'Ask questions of your data and get analysis you can check, not just charts.'],
-  ['Agentic music', 'Compose, arrange and produce music from an idea to a finished track.'],
-  ['Agentic translation', 'Translation that keeps meaning, tone and cultural context, not just words.'],
-  ['Agentic customer support', 'Patient, accurate help for customers, with humans stepped in when needed.'],
-  ['Agentic commerce', 'Find, compare and buy well, with prices and trade-offs made clear.'],
-  ['Agentic finance', 'Budgets, invoices and financial planning explained in plain language.'],
-  ['Agentic health', 'Everyday wellbeing support, reminders and preparation for professional care.'],
-  ['Agentic science', 'Hypotheses, literature, experiments and analysis, handled carefully.'],
-  ['Agentic personal life', 'Planning, reminders, travel and the small logistics of a busy life.'],
-  ['Agentic security', 'Privacy, permissions and safety checks that keep people and data protected.'],
-];
+import Base from '../layouts/Base.astro';
+import Hero from '../components/sections/Hero.astro';
+import Logos from '../components/sections/Logos.astro';
+import Why from '../components/sections/Why.astro';
+import Delegation from '../components/sections/Delegation.astro';
+import Testimonials from '../components/sections/Testimonials.astro';
+import Pricing from '../components/sections/Pricing.astro';
+import HowItWorks from '../components/sections/HowItWorks.astro';
+import Faq from '../components/sections/Faq.astro';
+import Integrations from '../components/sections/Integrations.astro';
+import DotnovaSections from '../components/sections/DotnovaSections.astro';
 ---
-<html lang="en-GB">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Dotnova — Free agentic AI for every sector</title>
-<meta name="description" content="Dotnova is building free agentic products across 30 sectors, hardest first: novel, manhwa, long video, game and long memory, then chat, browser, computer, voice, meetings, email, coding, media, research, automation, education, business and more. Iveli Beta is our flagship." />
-</head>
-<body>
-<header>
-  <a class="brand" href="#top"><span class="dot"></span>Dotnova</a>
-  <nav><a href="#vision">Vision</a><a href="#sectors">30 sectors</a><a href="#iveli">Iveli Beta</a><a href="#roadmap">Roadmap</a><a class="pill" href="mailto:team@dotnova.cv">Contact</a></nav>
-</header>
-<main id="top">
-  <section class="hero">
-    <p class="eyebrow">Free agentic AI, made for people</p>
-    <h1>An agentic product for every sector.</h1>
-    <p class="lede">Dotnova is not only an AI agent. We are building a family of free, practical agentic products across 30 sectors — starting with the hardest: novels, manhwa, long video, games and long memory. Helpful by default. Honest about what it is doing. Yours to direct.</p>
-    <div class="actions"><a class="button" href="#iveli">Meet Iveli Beta</a><a class="button ghost" href="#sectors">Explore all 30 sectors</a></div>
-    <div class="panel" aria-label="Example request">
-      <p class="you">You</p><p>“Prepare tomorrow’s meeting, summarise the research, and draft the follow-up email.”</p>
-      <p class="you">Dotnova</p><p>Done — here is the brief, the sources I used, and a draft for your approval before anything is sent.</p>
-    </div>
-  </section>
-  <section id="vision" class="section">
-    <p class="eyebrow">Our vision</p>
-    <h2>Powerful technology should not be a luxury.</h2>
-    <p>Good tools change what a person can attempt in a day. A student can learn faster. A small business can compete. A creator can finish the idea that has been waiting. We believe that kind of help should be free to start, easy to understand, and available far beyond a few wealthy markets.</p>
-    <p>So Dotnova is building across sectors, not in one narrow corner — and we are taking the hard problems first. A novel that stays coherent for 300 pages, a manhwa that keeps its characters, a long video that holds together, a game world that remembers, and memory that lasts for years: solve those, and the rest becomes stronger too.</p>
-    <div class="values">
-      <article><h3>Free to begin</h3><p>Start without a card. Learn what helps before you ever pay for anything.</p></article>
-      <article><h3>Human in control</h3><p>Dotnova shows its steps, asks before consequential actions, and accepts correction.</p></article>
-      <article><h3>Built for real life</h3><p>Plain language, modest devices, imperfect connections, busy days. We design for those first.</p></article>
-    </div>
-  </section>
-  <section id="sectors" class="section">
-    <p class="eyebrow">The Dotnova plan · 30 sectors</p>
-    <h2>Hardest first. Then everywhere.</h2>
-    <p class="intro">All 30 sectors in the Dotnova plan, in order: the five hardest first — novel, manhwa, long video, game and long memory — followed by the products for everyday work and life. Each shares the same principles: clarity, consent and follow-through.</p>
-    <div class="grid">
-      {sectors.map(([name, text], i) => <article><p class="num">{String(i + 1).padStart(2, '0')}</p><h3>{name}</h3><p>{text}</p></article>)}
-    </div>
-  </section>
-  <section id="iveli" class="flagship">
-    <div>
-      <p class="eyebrow light">Flagship · Beta</p>
-      <h2>Iveli Beta</h2>
-      <p>Iveli is where the Dotnova vision comes together first: a free agentic assistant that can chat, browse, research, write, plan and help you get things done — while keeping you in control of every important step.</p>
-      <p>It is a beta, and we will say so plainly. Things will improve in the open, shaped by the people who use it.</p>
-      <a class="button lightbtn" href="mailto:team@dotnova.cv?subject=Iveli%20Beta">Ask about Iveli Beta</a>
-    </div>
-    <ul>
-      <li>Chat with context, not just prompts</li>
-      <li>Browse and research with sources shown</li>
-      <li>Draft, edit and organise your work</li>
-      <li>Plan tasks and follow through, step by step</li>
-    </ul>
-  </section>
-  <section class="section split">
-    <div><p class="eyebrow">Also from Dotnova</p><h2>Pxuv</h2></div>
-    <p>Pxuv is part of the Dotnova family and is in development. We would rather show you something real than promise something vague — more will be shared here as it is ready. If you would like early news, write to <a href="mailto:team@dotnova.cv?subject=Pxuv">team@dotnova.cv</a>.</p>
-  </section>
-  <section id="roadmap" class="section">
-    <p class="eyebrow">Roadmap</p>
-    <h2>Where we are going</h2>
-    <ol class="road">
-      <li><strong>Now</strong><span>Iveli Beta as our flagship, learning from real users and improving in public.</span></li>
-      <li><strong>Hard first</strong><span>Novel, manhwa, long video, game and long memory — the foundations everything else builds on.</span></li>
-      <li><strong>Next</strong><span>Deeper agentic tools for browser, computer, voice, meetings and email.</span></li>
-      <li><strong>Then</strong><span>The remaining sectors: coding, media, research, education, business, design, data and beyond — all 30.</span></li>
-      <li><strong>Always</strong><span>Free access at the core, clearer controls, and support for more languages and places.</span></li>
-    </ol>
-  </section>
-  <section class="cta">
-    <h2>Help us build it well.</h2>
-    <p>Tell us what you are trying to do, where tools let you down, or what you would like Dotnova to make next. We read every message.</p>
-    <a class="button" href="mailto:team@dotnova.cv">team@dotnova.cv</a>
-  </section>
-</main>
-<footer>
-  <span>© Dotnova</span><span>Free agentic AI for every sector</span><a href="mailto:team@dotnova.cv">team@dotnova.cv</a><small>Bangladesh</small>
-</footer>
-<style>
-:root{color-scheme:light;--ink:#101828;--muted:#52607a;--line:#dfe5f2;--blue:#2447f9;--lime:#c8f169;--bg:#f7f8fc}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-a{color:var(--blue)}header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(247,248,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.brand{font-weight:800;font-size:1.35rem;color:var(--ink);text-decoration:none;display:flex;gap:9px;align-items:center}.dot{width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px var(--lime)}
-nav{display:flex;gap:24px;align-items:center}nav a{color:var(--ink);text-decoration:none;font-weight:600}.pill{border:1px solid var(--ink);border-radius:999px;padding:7px 16px}
-main{max-width:1180px;margin:auto;padding:0 5vw}.hero{padding:96px 0 72px;max-width:920px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:800;color:var(--blue)}
-h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.04em;margin:14px 0 22px}h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.12;letter-spacing:-.03em;margin:10px 0 18px}h3{margin:0 0 8px}
-.lede{font-size:1.28rem;color:var(--muted);max-width:760px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0}.button{display:inline-block;background:var(--blue);color:white;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px}.button.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.panel{background:white;border:1px solid var(--line);border-radius:24px;padding:26px 30px;box-shadow:0 24px 60px rgba(16,24,40,.08);max-width:760px}.panel .you{font-weight:800;color:var(--blue);margin-bottom:2px}.panel p{margin-top:0}
-.section{padding:72px 0;border-top:1px solid var(--line)}.section>p{max-width:800px;color:var(--muted);font-size:1.08rem}.intro{margin-bottom:34px}
-.values,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px}.values article,.grid article{background:white;border:1px solid var(--line);border-radius:20px;padding:24px}.values p,.grid p{color:var(--muted);margin:0}.grid .num{color:var(--blue);font-weight:800;font-size:.85rem;margin-bottom:10px}
-.flagship{background:#101828;color:white;border-radius:32px;padding:56px;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;margin:20px 0 72px}.flagship p{color:#cbd5e1;font-size:1.08rem}.eyebrow.light{color:var(--lime)}.lightbtn{background:var(--lime);color:#101828;margin-top:14px}.flagship ul{list-style:none;padding:0;margin:0;display:grid;gap:14px;align-content:center}.flagship li{border:1px solid #344054;border-radius:16px;padding:16px 18px}
-.split{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}.road{list-style:none;padding:0;margin:36px 0 0}.road li{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}.road strong{color:var(--blue)}.road span{color:var(--muted)}
-.cta{text-align:center;padding:80px 24px 96px}.cta p{color:var(--muted);max-width:620px;margin:0 auto 28px}
-footer{display:flex;gap:22px;flex-wrap:wrap;align-items:center;padding:26px 5vw;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}footer small{margin-left:auto;font-size:.78rem}
-@media(max-width:760px){nav a:not(.pill){display:none}.flagship,.split{grid-template-columns:1fr;padding:36px 26px}.hero{padding-top:56px}.road li{grid-template-columns:80px 1fr}}
-</style>
-</body>
-</html>
+<Base
+  title="Dotnova — Free agentic AI for every sector"
+  description="Dotnova is building free agentic products across 30 sectors, hardest first: novel, manhwa, long video, game and long memory. Iveli Beta is our flagship."
+  path="/"
+>
+  <Hero />
+  <Logos />
+  <DotnovaSections part="about" />
+  <Why />
+  <Delegation />
+  <DotnovaSections part="vision" />
+  <DotnovaSections part="sectors" />
+  <Testimonials />
+  <DotnovaSections part="iveli" />
+  <Pricing />
+  <HowItWorks />
+  <DotnovaSections part="roadmap" />
+  <Faq />
+  <Integrations />
+  <DotnovaSections part="contact" />
+</Base>
