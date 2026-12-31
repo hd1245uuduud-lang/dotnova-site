@@ -7,15 +7,15 @@
           "kind": "mark",
           "w": 24,
           "h": 24,
-          "d": "/dotnova-site/assets/logo-cloudplex-mark-d.svg",
-          "h2": "/dotnova-site/assets/logo-cloudplex-mark-h.svg"
+          "d": "/assets/logo-cloudplex-mark-d.svg",
+          "h2": "/assets/logo-cloudplex-mark-h.svg"
         },
         {
           "kind": "type",
           "w": 88,
           "h": 19,
-          "d": "/dotnova-site/assets/logo-cloudplex-type-d.svg",
-          "h2": "/dotnova-site/assets/logo-cloudplex-type-h.svg"
+          "d": "/assets/logo-cloudplex-type-d.svg",
+          "h2": "/assets/logo-cloudplex-type-h.svg"
         }
       ]
     },
@@ -26,15 +26,15 @@
           "kind": "mark",
           "w": 25,
           "h": 20,
-          "d": "/dotnova-site/assets/logo-tytotone-mark-d.svg",
-          "h2": "/dotnova-site/assets/logo-tytotone-mark-h.svg"
+          "d": "/assets/logo-tytotone-mark-d.svg",
+          "h2": "/assets/logo-tytotone-mark-h.svg"
         },
         {
           "kind": "type",
           "w": 90,
           "h": 16,
-          "d": "/dotnova-site/assets/logo-tytotone-type-d.svg",
-          "h2": "/dotnova-site/assets/logo-tytotone-type-h.svg"
+          "d": "/assets/logo-tytotone-type-d.svg",
+          "h2": "/assets/logo-tytotone-type-h.svg"
         }
       ]
     },
@@ -45,15 +45,15 @@
           "kind": "mark",
           "w": 28,
           "h": 24,
-          "d": "/dotnova-site/assets/logo-bloopglow-mark-d.svg",
-          "h2": "/dotnova-site/assets/logo-bloopglow-mark-h.svg"
+          "d": "/assets/logo-bloopglow-mark-d.svg",
+          "h2": "/assets/logo-bloopglow-mark-h.svg"
         },
         {
           "kind": "type",
           "w": 78,
           "h": 19,
-          "d": "/dotnova-site/assets/logo-bloopglow-type-d.svg",
-          "h2": "/dotnova-site/assets/logo-bloopglow-type-h.svg"
+          "d": "/assets/logo-bloopglow-type-d.svg",
+          "h2": "/assets/logo-bloopglow-type-h.svg"
         }
       ]
     },
@@ -64,15 +64,15 @@
           "kind": "mark",
           "w": 27,
           "h": 22,
-          "d": "/dotnova-site/assets/logo-zingzap-mark-d.svg",
-          "h2": "/dotnova-site/assets/logo-zingzap-mark-h.svg"
+          "d": "/assets/logo-zingzap-mark-d.svg",
+          "h2": "/assets/logo-zingzap-mark-h.svg"
         },
         {
           "kind": "type",
           "w": 80,
           "h": 18,
-          "d": "/dotnova-site/assets/logo-zingzap-type-d.svg",
-          "h2": "/dotnova-site/assets/logo-zingzap-type-h.svg"
+          "d": "/assets/logo-zingzap-type-d.svg",
+          "h2": "/assets/logo-zingzap-type-h.svg"
         }
       ]
     },
@@ -83,8 +83,8 @@
           "kind": "type",
           "w": 80,
           "h": 18,
-          "d": "/dotnova-site/assets/logo-junotwig-d.svg",
-          "h2": "/dotnova-site/assets/logo-junotwig-h.svg"
+          "d": "/assets/logo-junotwig-d.svg",
+          "h2": "/assets/logo-junotwig-h.svg"
         }
       ]
     }
@@ -93,8 +93,8 @@
     {
       "num": "01",
       "active": false,
-      "mosaic": "/dotnova-site/assets/mosaic-a.webp",
-      "image": "/dotnova-site/assets/benefit-1.webp",
+      "mosaic": "/assets/mosaic-a.webp",
+      "image": "/assets/benefit-1.webp",
       "w": 772,
       "h": 492,
       "title": "Always context-aware",
@@ -103,8 +103,8 @@
     {
       "num": "02",
       "active": true,
-      "mosaic": "/dotnova-site/assets/mosaic-d.webp",
-      "image": "/dotnova-site/assets/parleys-plan.webp",
+      "mosaic": "/assets/mosaic-d.webp",
+      "image": "/assets/parleys-plan.webp",
       "w": 772,
       "h": 492,
       "title": "Takes real action",
@@ -113,8 +113,8 @@
     {
       "num": "03",
       "active": false,
-      "mosaic": "/dotnova-site/assets/mosaic-b.webp",
-      "image": "/dotnova-site/assets/benefit-3.webp",
+      "mosaic": "/assets/mosaic-b.webp",
+      "image": "/assets/benefit-3.webp",
       "w": 772,
       "h": 492,
       "title": "Connects everything",
@@ -123,8 +123,8 @@
     {
       "num": "04",
       "active": false,
-      "mosaic": "/dotnova-site/assets/mosaic-c.webp",
-      "image": "/dotnova-site/assets/benefit-4.webp",
+      "mosaic": "/assets/mosaic-c.webp",
+      "image": "/assets/benefit-4.webp",
       "w": 772,
       "h": 492,
       "title": "Gets better over time",
@@ -136,8 +136,8 @@
       "step": 0,
       "label": "Natural language commands",
       "desc": "Just speak naturally — \"prep my Monday morning\" or \"follow up with leads who haven't replied in 5 days.\"",
-      "mock": "/dotnova-site/assets/mock-0.webp",
-      "srcset": "/dotnova-site/assets/mock-0.webp 1x, /assets/mock-0@2x.webp 2x",
+      "mock": "/assets/mock-0.webp",
+      "srcset": "/assets/mock-0.webp 1x, /assets/mock-0@2x.webp 2x",
       "w": 1708,
       "h": 1100
     },
@@ -145,8 +145,8 @@
       "step": 1,
       "label": "Multi-step task execution",
       "desc": "From a single intent, Dotnova plans the full sequence, runs every step, and recovers when something breaks.",
-      "mock": "/dotnova-site/assets/mock-2.webp",
-      "srcset": "/dotnova-site/assets/mock-2.webp 1x, /assets/mock-2@2x.webp 2x",
+      "mock": "/assets/mock-2.webp",
+      "srcset": "/assets/mock-2.webp 1x, /assets/mock-2@2x.webp 2x",
       "w": 1708,
       "h": 1100
     },
@@ -154,8 +154,8 @@
       "step": 2,
       "label": "Human-in-the-loop control",
       "desc": "Stay in charge of high-stakes actions. Dotnova pauses for approval whenever the call should be yours.",
-      "mock": "/dotnova-site/assets/mock-1.webp",
-      "srcset": "/dotnova-site/assets/mock-1.webp 1x, /assets/mock-1@2x.webp 2x",
+      "mock": "/assets/mock-1.webp",
+      "srcset": "/assets/mock-1.webp 1x, /assets/mock-1@2x.webp 2x",
       "w": 1708,
       "h": 1103
     },
@@ -163,8 +163,8 @@
       "step": 3,
       "label": "Persistent user profile",
       "desc": "Knows your team, your tools, your customers, across every session, never starting from zero.",
-      "mock": "/dotnova-site/assets/mock-3.webp",
-      "srcset": "/dotnova-site/assets/mock-3.webp 1x, /assets/mock-3@2x.webp 2x",
+      "mock": "/assets/mock-3.webp",
+      "srcset": "/assets/mock-3.webp 1x, /assets/mock-3@2x.webp 2x",
       "w": 1708,
       "h": 1100
     }
@@ -172,35 +172,35 @@
   "testimonials": [
     {
       "quote": "Dotnova does what every other AI tool promised but never delivered — it actually takes things off my plate. My inbox went from 200 unread to zero, daily.",
-      "avatar": "/dotnova-site/assets/avatar-james.webp",
-      "srcset": "/dotnova-site/assets/avatar-james.webp 1x, /assets/avatar-james@2x.webp 2x",
+      "avatar": "/assets/avatar-james.webp",
+      "srcset": "/assets/avatar-james.webp 1x, /assets/avatar-james@2x.webp 2x",
       "name": "James R.",
       "role": "CEO, CloudPlex"
     },
     {
       "quote": "I was skeptical about 'AI partners' — but Dotnova learned my communication style in a week and now drafts emails I barely need to edit. Genuinely impressive.",
-      "avatar": "/dotnova-site/assets/avatar-sophie.webp",
-      "srcset": "/dotnova-site/assets/avatar-sophie.webp 1x, /assets/avatar-sophie@2x.webp 2x",
+      "avatar": "/assets/avatar-sophie.webp",
+      "srcset": "/assets/avatar-sophie.webp 1x, /assets/avatar-sophie@2x.webp 2x",
       "name": "Sophie K.",
       "role": "VP Marketing, Tytotone"
     },
     {
       "quote": "The CRM follow-up workflow alone saved our sales team 12 hours a week. And the meeting notes are better than anything our team was writing manually.\"",
-      "avatar": "/dotnova-site/assets/avatar-daniel.webp",
-      "srcset": "/dotnova-site/assets/avatar-daniel.webp 1x, /assets/avatar-daniel@2x.webp 2x",
+      "avatar": "/assets/avatar-daniel.webp",
+      "srcset": "/assets/avatar-daniel.webp 1x, /assets/avatar-daniel@2x.webp 2x",
       "name": "Daniel M.",
       "role": "Head of Sales, Bloopglow"
     },
     {
       "quote": "Dotnova is the first AI tool that actually reduces my workload. I stay on top of emails, clients, and meetings without the usual chaos",
-      "avatar": "/dotnova-site/assets/avatar-paul.webp",
+      "avatar": "/assets/avatar-paul.webp",
       "srcset": "",
       "name": "Paul M.",
       "role": "Operations Director, ZingZap"
     },
     {
       "quote": "Dotnova feels like the assistant I always needed. It keeps conversations organized, handles follow-ups, and saves me hours every week.”",
-      "avatar": "/dotnova-site/assets/avatar-emily.webp",
+      "avatar": "/assets/avatar-emily.webp",
       "srcset": "",
       "name": "Emily C.",
       "role": "Head of Client Success, Junotwig"
@@ -233,35 +233,35 @@
       "dir": "left",
       "tiles": [
         {
-          "src": "/dotnova-site/assets/icons/onenote.svg",
+          "src": "/assets/icons/onenote.svg",
           "alt": "OneNote"
         },
         {
-          "src": "/dotnova-site/assets/icons/notion.svg",
+          "src": "/assets/icons/notion.svg",
           "alt": "Notion"
         },
         {
-          "src": "/dotnova-site/assets/icons/trello.svg",
+          "src": "/assets/icons/trello.svg",
           "alt": "Trello"
         },
         {
-          "src": "/dotnova-site/assets/icons/linear.svg",
+          "src": "/assets/icons/linear.svg",
           "alt": "Linear"
         },
         {
-          "src": "/dotnova-site/assets/icons/loom.svg",
+          "src": "/assets/icons/loom.svg",
           "alt": "Loom"
         },
         {
-          "src": "/dotnova-site/assets/icons/zapier.svg",
+          "src": "/assets/icons/zapier.svg",
           "alt": "Zapier"
         },
         {
-          "src": "/dotnova-site/assets/icons/gcal.svg",
+          "src": "/assets/icons/gcal.svg",
           "alt": "Google Calendar"
         },
         {
-          "src": "/dotnova-site/assets/icons/slack.svg",
+          "src": "/assets/icons/slack.svg",
           "alt": "Slack"
         }
       ]
@@ -270,35 +270,35 @@
       "dir": "right",
       "tiles": [
         {
-          "src": "/dotnova-site/assets/icons/loom.svg",
+          "src": "/assets/icons/loom.svg",
           "alt": "Loom"
         },
         {
-          "src": "/dotnova-site/assets/icons/trello.svg",
+          "src": "/assets/icons/trello.svg",
           "alt": "Trello"
         },
         {
-          "src": "/dotnova-site/assets/icons/notion.svg",
+          "src": "/assets/icons/notion.svg",
           "alt": "Notion"
         },
         {
-          "src": "/dotnova-site/assets/icons/slack.svg",
+          "src": "/assets/icons/slack.svg",
           "alt": "Slack"
         },
         {
-          "src": "/dotnova-site/assets/icons/zapier.svg",
+          "src": "/assets/icons/zapier.svg",
           "alt": "Zapier"
         },
         {
-          "src": "/dotnova-site/assets/icons/onenote.svg",
+          "src": "/assets/icons/onenote.svg",
           "alt": "OneNote"
         },
         {
-          "src": "/dotnova-site/assets/icons/gcal.svg",
+          "src": "/assets/icons/gcal.svg",
           "alt": "Google Calendar"
         },
         {
-          "src": "/dotnova-site/assets/icons/linear.svg",
+          "src": "/assets/icons/linear.svg",
           "alt": "Linear"
         }
       ]
@@ -482,28 +482,6 @@
   ],
   "navLinks": [
     {
-      "href": "/workflows",
-      "label": "Workflows",
-      "dropdown": [
-        {
-          "href": "/workflow-1",
-          "label": "Lead enrichment"
-        },
-        {
-          "href": "/workflow-2",
-          "label": "Inbound triage"
-        },
-        {
-          "href": "/workflow-3",
-          "label": "Ticket triage"
-        }
-      ]
-    },
-    {
-      "href": "/pricing",
-      "label": "Pricing"
-    },
-    {
       "label": "About",
       "href": "/about"
     },
@@ -524,12 +502,34 @@
       "href": "/roadmap"
     },
     {
-      "href": "/contact",
-      "label": "Contact"
+      "href": "/pricing",
+      "label": "Pricing"
     },
     {
       "href": "/blog",
       "label": "Blog"
+    },
+    {
+      "href": "/contact",
+      "label": "Contact"
+    },
+    {
+      "href": "/workflows",
+      "label": "Workflows",
+      "dropdown": [
+        {
+          "href": "/workflow-1",
+          "label": "Lead enrichment"
+        },
+        {
+          "href": "/workflow-2",
+          "label": "Inbound triage"
+        },
+        {
+          "href": "/workflow-3",
+          "label": "Ticket triage"
+        }
+      ]
     }
   ],
   "hiwTabs": [
@@ -553,7 +553,7 @@
       "title": "Why Less Is More for Agents",
       "excerpt": "Agents that try to do everything fail unpredictably. A case for narrow scope and clear boundaries.",
       "dateLabel": "Jun 9, 2026",
-      "cover": "/dotnova-site/assets/post-minimal-agent.webp",
+      "cover": "/assets/post-minimal-agent.webp",
       "featured": true
     },
     {
@@ -562,7 +562,7 @@
       "title": "Building Real-Time Agent Memory",
       "excerpt": "The architecture behind Dotnova's persistent memory layer — tradeoffs, failures, and what we landed on.",
       "dateLabel": "May 28, 2026",
-      "cover": "/dotnova-site/assets/post-agent-memory.webp",
+      "cover": "/assets/post-agent-memory.webp",
       "side": true
     },
     {
@@ -571,7 +571,7 @@
       "title": "Lessons from Our Routing Layer",
       "excerpt": "Not all tasks belong to the same model. How we built a dispatcher that picks the right one.",
       "dateLabel": "May 19, 2026",
-      "cover": "/dotnova-site/assets/post-routing-layer.webp",
+      "cover": "/assets/post-routing-layer.webp",
       "side": true
     },
     {
@@ -580,7 +580,7 @@
       "title": "Why 2026 Is Different from Every AI Hype Cycle Before It",
       "excerpt": "What makes this moment structurally different — and why the skeptics are half-right.",
       "dateLabel": "May 7, 2026",
-      "cover": "/dotnova-site/assets/post-agentic-shift.webp",
+      "cover": "/assets/post-agentic-shift.webp",
       "side": true
     },
     {
@@ -588,42 +588,42 @@
       "category": "Use Cases",
       "title": "Managing Customer Requests with Dotnova",
       "dateLabel": "Apr 24, 2026",
-      "cover": "/dotnova-site/assets/post-customer-requests.webp"
+      "cover": "/assets/post-customer-requests.webp"
     },
     {
       "slug": "designing-for-failure-what-happens-when-your-agent-gets-it-wrong",
       "category": "Agent Design",
       "title": "When Your Agent Gets It Wrong",
       "dateLabel": "Apr 15, 2026",
-      "cover": "/dotnova-site/assets/post-agent-wrong.webp"
+      "cover": "/assets/post-agent-wrong.webp"
     },
     {
       "slug": "smarter-handoffs-enhancing-agent-to-human-escalation",
       "category": "Product Updates",
       "title": "Enhancing Agent-to-Human Escalation",
       "dateLabel": "Apr 2, 2026",
-      "cover": "/dotnova-site/assets/post-escalation.webp"
+      "cover": "/assets/post-escalation.webp"
     },
     {
       "slug": "how-a-12-person-ops-team-automated-their-entire-onboarding-flow",
       "category": "Use Cases",
       "title": "How a 12-Person Team Automated Onboarding",
       "dateLabel": "Mar 21, 2026",
-      "cover": "/dotnova-site/assets/post-onboarding.webp"
+      "cover": "/assets/post-onboarding.webp"
     },
     {
       "slug": "how-smaller-models-yield-better-results",
       "category": "Agent Design",
       "title": "How Smaller Models Yield Better Results",
       "dateLabel": "Mar 10, 2026",
-      "cover": "/dotnova-site/assets/post-smaller-models.webp"
+      "cover": "/assets/post-smaller-models.webp"
     },
     {
       "slug": "dotnova-2.0-meet-the-new-agent-builder",
       "category": "Product Updates",
       "title": "Dotnova 2.0: Meet the New Agent Builder",
       "dateLabel": "Feb 26, 2026",
-      "cover": "/dotnova-site/assets/post-dotnova-2.webp"
+      "cover": "/assets/post-dotnova-2.webp"
     }
   ],
   "relatedPosts": [
@@ -631,21 +631,21 @@
       "category": "Engineering",
       "title": "Lessons from Our Routing Layer",
       "dateLabel": "May 19, 2026",
-      "cover": "/dotnova-site/assets/post-routing-layer.webp",
+      "cover": "/assets/post-routing-layer.webp",
       "slug": "orchestrating-multiple-models-lessons-from-building-our-routing-layer"
     },
     {
       "category": "Engineering",
       "title": "Why We Replaced Webhooks",
       "dateLabel": "Nov 6, 2025",
-      "cover": "/dotnova-site/assets/post-webhooks.webp",
+      "cover": "/assets/post-webhooks.webp",
       "slug": null
     },
     {
       "category": "Engineering",
       "title": "Scaling Our Agent Pipeline",
       "dateLabel": "Oct 9, 2025",
-      "cover": "/dotnova-site/assets/post-pipeline.webp",
+      "cover": "/assets/post-pipeline.webp",
       "slug": null
     }
   ],
@@ -656,7 +656,7 @@
       "title": "Lead enrichment",
       "card": "Turn a name and email into a complete, ICP-scored profile — pulled from eight sources, written in your CRM voice, with reasoning attached to every field.",
       "lede": "Turn every new contact into a complete, ICP-scored profile — pulled from 4 sources, written in your CRM's voice, with reasoning attached to every field.",
-      "hero": "/dotnova-site/assets/wf1-hero.webp",
+      "hero": "/assets/wf1-hero.webp",
       "heroAlt": "Interface with integrations",
       "sectionTitle": "Built for the part of sales",
       "sectionTitleEm": "nobody wants to do.",
@@ -664,7 +664,7 @@
       "wide": {
         "title": "Written in your CRM's voice",
         "desc": "Learned from your team’s last 200 notes. No \"leveraging synergies.\" Variables stay variables.",
-        "image": "/dotnova-site/assets/wf1-customers.webp",
+        "image": "/assets/wf1-customers.webp",
         "alt": "List of customers"
       },
       "features": [
@@ -688,7 +688,7 @@
       "quote": "We're scoring 8,000 inbound leads a month now. The team only touches the top 12% — and they touch them six minutes after the form fill, not six hours.",
       "name": "James R.",
       "role": "CEO, CloudPlex",
-      "avatar": "/dotnova-site/assets/avatar-james.webp",
+      "avatar": "/assets/avatar-james.webp",
       "brand": "Cloudplex",
       "stat": "92%",
       "statLabel": "routing accuracy"
@@ -699,7 +699,7 @@
       "title": "Inbound triage",
       "card": "Score every form fill, route hot leads to the right AE in Slack within 90 seconds — with a one-line brief.",
       "lede": "The first 90 seconds of every new lead — classify intent, apply your routing rules, and put the right rep in the conversation.",
-      "hero": "/dotnova-site/assets/wf2-hero.webp",
+      "hero": "/assets/wf2-hero.webp",
       "heroAlt": "Interface of automation",
       "sectionTitle": "The first 90 seconds",
       "sectionTitleEm": "matter the most.",
@@ -707,7 +707,7 @@
       "wide": {
         "title": "Routing rules in plain English",
         "desc": "Territory, segment, round-robin, capacity — all editable on a Friday afternoon without breaking anyone’s quota",
-        "image": "/dotnova-site/assets/wf2-prompt.webp",
+        "image": "/assets/wf2-prompt.webp",
         "alt": "Promt on the black background"
       },
       "features": [
@@ -731,7 +731,7 @@
       "quote": "The routing rules are the part nobody believes until they see them. I changed our 'enterprise' threshold from 500 to 250 seats on a Friday afternoon without filing a ticket.",
       "name": "Sophie K.",
       "role": "VP Marketing, Tytotone",
-      "avatar": "/dotnova-site/assets/avatar-sophie.webp",
+      "avatar": "/assets/avatar-sophie.webp",
       "brand": "TYTOTONE",
       "stat": "3.4×",
       "statLabel": "more demos booked from inbound"
@@ -742,7 +742,7 @@
       "title": "Ticket triage",
       "card": "Read incoming tickets, label, prioritize, assign to the right queue — with reasoning attached for audit.",
       "lede": "Read every incoming ticket, classify it on four dimensions, draft a reply from your help center, and route only what your team should actually touch.",
-      "hero": "/dotnova-site/assets/wf3-hero.webp",
+      "hero": "/assets/wf3-hero.webp",
       "heroAlt": "Interface of automation for tickets",
       "sectionTitle": "Built for the queue",
       "sectionTitleEm": "that never empties.",
@@ -750,7 +750,7 @@
       "wide": {
         "title": "Drafted from your help center",
         "desc": "Reply written from your docs and past resolutions — every claim cites the doc it came from. No hallucinated knowledge base.",
-        "image": "/dotnova-site/assets/wf3-draft.webp",
+        "image": "/assets/wf3-draft.webp",
         "alt": "Draft of response of agent"
       },
       "features": [
@@ -774,7 +774,7 @@
       "quote": "Two-thirds of inbound now closes on the draft Dotnova wrote — because the answer is grounded in our actual docs, not a hallucination.",
       "name": "Paul M.",
       "role": "Operations Director, ZingZap",
-      "avatar": "/dotnova-site/assets/avatar-paul.webp",
+      "avatar": "/assets/avatar-paul.webp",
       "brand": "ZingZap",
       "stat": "62%",
       "statLabel": "tickets resolved on first reply"

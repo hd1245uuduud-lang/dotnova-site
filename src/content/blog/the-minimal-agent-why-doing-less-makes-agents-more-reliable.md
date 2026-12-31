@@ -6,9 +6,9 @@ date: 2026-06-09
 author: "Ethan Caldwell"
 authorRole: "Content Strategist"
 authorOrg: "Dotnova"
-avatar: "/dotnova-site/assets/author-marcus.webp"
-cover: "/dotnova-site/assets/post-minimal-agent.webp"
-ogImage: "/dotnova-site/assets/post-minimal-agent.jpg"
+avatar: "/assets/author-marcus.webp"
+cover: "/assets/post-minimal-agent.webp"
+ogImage: "/assets/post-minimal-agent.jpg"
 ---
 There's a temptation, when building AI agents, to give them everything. Every tool, every permission, every possible path to a solution. It feels responsible — like you're setting them up to succeed. In practice, it's how you set them up to fail in ways you can't predict.
 

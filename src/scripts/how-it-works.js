@@ -10,7 +10,7 @@ export function init(reduced) {
     if (!player) player = new Promise((resolve, reject) => {
       if (window.lottie) return resolve();
       const s = document.createElement("script");
-      s.src = "/dotnova-site/assets/lottie.min.js";
+      s.src = "/assets/lottie.min.js";
       s.onload = () => resolve();
       s.onerror = reject;
       document.head.appendChild(s);
@@ -22,7 +22,7 @@ export function init(reduced) {
   if (hiwPanel) {
     const pills = Array.from(hiwPanel.querySelectorAll(".hiw__pill"));
     const stages = Array.from(hiwPanel.querySelectorAll(".hiw__lottie"));
-    const files = ["/dotnova-site/assets/hiw-1.json", "/dotnova-site/assets/hiw-2.json", "/dotnova-site/assets/hiw-3.json"];
+    const files = ["/assets/hiw-1.json", "/assets/hiw-2.json", "/assets/hiw-3.json"];
     const players = new Array(files.length).fill(null);
 
     const load = (i) => {

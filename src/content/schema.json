@@ -3,15 +3,15 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Dotnova",
-    "url": "https://hd1245uuduud-lang.github.io/dotnova-site",
-    "logo": "https://hd1245uuduud-lang.github.io/dotnova-site/assets/favicon.png",
+    "url": "https://dotnova.cv",
+    "logo": "https://dotnova.cv/assets/favicon.png",
     "description": "Dotnova is an AI agent Astro template for SaaS startups, automation products, and agent-led workflow tools."
   },
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Dotnova AI Agent Astro Template",
-    "url": "https://hd1245uuduud-lang.github.io/dotnova-site",
+    "url": "https://dotnova.cv",
     "description": "A polished Astro template for AI agent startups, SaaS teams, and automation products."
   },
   {
@@ -24,8 +24,8 @@
     },
     "category": "Astro template",
     "description": "An Astro website template for AI agent startups with pages for workflows, pricing, blog content, waitlists, and customer conversion.",
-    "url": "https://hd1245uuduud-lang.github.io/dotnova-site",
-    "image": "https://hd1245uuduud-lang.github.io/dotnova-site/assets/og-image.jpg",
+    "url": "https://dotnova.cv",
+    "image": "https://dotnova.cv/assets/og-image.jpg",
     "offers": {
       "@type": "Offer",
       "url": "https://startfrom.co/templates/dotnova",
