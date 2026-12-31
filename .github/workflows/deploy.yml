@@ -9,7 +9,7 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,8 +20,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Rebrand Parley structure to Dotnova
-        run: node scripts/rebrand.mjs
+      - name: Rebrand Parley structure to Dotnova and add pages
+        run: node scripts/rebrand.mjs && node scripts/pages.mjs
       - name: Commit rebrand if changed
         run: |
           if [ -n "$(git status --porcelain)" ]; then
