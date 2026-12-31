@@ -1,5 +1,9 @@
-// Creates the Dotnova pages missing from the Parley template, using its Base layout.
+// Creates missing Dotnova pages and fixes the Iveli/Pxuv fragment.
 import { readFileSync, writeFileSync } from 'node:fs';
+const sec = 'src/components/sections/DotnovaSections.astro';
+let s = readFileSync(sec, 'utf8');
+const fixed = s.replace('subject=Pxuv">team@dotnova.cv</a>.</p></section>', 'subject=Pxuv">team@dotnova.cv</a>.</p></section></>}');
+if (fixed !== s) { writeFileSync(sec, fixed); console.log('fixed fragment'); }
 for (const [slug, title, part] of [['about','About Dotnova','about'],['vision','Vision — Dotnova','vision'],['sectors','30 sectors — Dotnova','sectors'],['iveli','Iveli Beta — Dotnova flagship','iveli'],['roadmap','Roadmap — Dotnova','roadmap']]) {
   const file = 'src/pages/' + slug + '.astro';
   let exists = true; try { readFileSync(file, 'utf8'); } catch { exists = false; }
