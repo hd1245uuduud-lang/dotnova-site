@@ -1,11 +1,15 @@
-// Creates missing Dotnova pages and fixes the Iveli/Pxuv fragment.
+// Creates missing Dotnova pages and fixes the Iveli/Pxuv blocks.
 import { readFileSync, writeFileSync } from 'node:fs';
 const sec = 'src/components/sections/DotnovaSections.astro';
 let s = readFileSync(sec, 'utf8');
-let fixed = s.replace('subject=Pxuv">team@dotnova.cv</a>.</p></section>', 'subject=Pxuv">team@dotnova.cv</a>.</p></section></>}');
-fixed = fixed.replace('{show(\'iveli\') && <><section', '{show(\'iveli\') && <Fragment><section');
-fixed = fixed.replace('</section></>}', '</section></Fragment>}');
-if (fixed !== s) { writeFileSync(sec, fixed); console.log('fixed fragment'); }
+let fixed = s;
+fixed = fixed.replace('{show(\'iveli\') && <Fragment><section', '{show(\'iveli\') && <section');
+fixed = fixed.replace('{show(\'iveli\') && <><section', '{show(\'iveli\') && <section');
+fixed = fixed.replace('</ul>\n</section>\n<section class="dn-sec dn-split">', '</ul>\n</section>}\n{show(\'iveli\') && <section class="dn-sec dn-split">');
+fixed = fixed.replace('subject=Pxuv">team@dotnova.cv</a>.</p></section></Fragment>}', 'subject=Pxuv">team@dotnova.cv</a>.</p></section>}');
+fixed = fixed.replace('subject=Pxuv">team@dotnova.cv</a>.</p></section></>}', 'subject=Pxuv">team@dotnova.cv</a>.</p></section>}');
+fixed = fixed.replace('subject=Pxuv">team@dotnova.cv</a>.</p></section>\n', 'subject=Pxuv">team@dotnova.cv</a>.</p></section>}\n');
+if (fixed !== s) { writeFileSync(sec, fixed); console.log('fixed blocks'); }
 for (const [slug, title, part] of [['about','About Dotnova','about'],['vision','Vision — Dotnova','vision'],['sectors','30 sectors — Dotnova','sectors'],['iveli','Iveli Beta — Dotnova flagship','iveli'],['roadmap','Roadmap — Dotnova','roadmap']]) {
   const file = 'src/pages/' + slug + '.astro';
   let exists = true; try { readFileSync(file, 'utf8'); } catch { exists = false; }
