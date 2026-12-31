@@ -37,7 +37,7 @@ const blurbs: Record<string,string> = {
     {sectors.map((name, i) => <article class={i < 5 ? 'dn-card hard dn-reveal' : 'dn-card dn-reveal'}><p class="dn-num">{String(i+1).padStart(2,'0')}{i<5 && <b>Hard first</b>}</p><h3>Agentic {name.toLowerCase()}</h3><p>{blurbs[name] ?? 'Practical, free agentic help shaped for this part of work and life, with you in control.'}</p></article>)}
   </div>
 </section>}
-{show('iveli') && <section id="iveli" class="dn-flag dn-reveal">
+{show('iveli') && <><section id="iveli" class="dn-flag dn-reveal">
   <div><p class="dn-eyebrow light">Flagship · Beta</p><h2>Iveli Beta</h2>
   <p>Iveli is where the Dotnova vision comes together first: a free agentic assistant that can chat, browse, research, write, plan and help you get things done — while keeping you in control of every important step.</p>
   <p>It is a beta, and we will say so plainly. Things will improve in the open, shaped by the people who use it.</p>

@@ -1,14 +1,14 @@
 ---
-title: "Managing Customer Requests with Parley"
+title: "Managing Customer Requests with Dotnova"
 category: "Use Cases"
 excerpt: "How support teams are cutting triage time by delegating the first touch to an agent."
 date: 2026-04-24
 author: "Maya Thornton"
 authorRole: "Content Strategist"
-authorOrg: "Parley"
-avatar: "/assets/author-maya.webp"
-cover: "/assets/post-customer-requests.webp"
-ogImage: "/assets/post-customer-requests.jpg"
+authorOrg: "Dotnova"
+avatar: "/dotnova-site/assets/author-maya.webp"
+cover: "/dotnova-site/assets/post-customer-requests.webp"
+ogImage: "/dotnova-site/assets/post-customer-requests.jpg"
 ---
 Modern organizations increasingly deal with a constant stream of incoming requests: messages, forms, tickets, and internal tasks. Traditionally, these inputs are handled through manual triage — someone reads the request, decides what it means, and forwards it to the right place.
 

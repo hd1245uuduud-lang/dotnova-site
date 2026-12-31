@@ -1,14 +1,14 @@
 ---
 title: "How a 12-Person Team Automated Onboarding"
 category: "Use Cases"
-excerpt: "One workflow, three agents, zero manual steps. A look inside a real Parley deployment."
+excerpt: "One workflow, three agents, zero manual steps. A look inside a real Dotnova deployment."
 date: 2026-03-21
 author: "Emily Osei"
 authorRole: "Senior Technical Writer"
-authorOrg: "Parley"
-avatar: "/assets/author-emily.webp"
-cover: "/assets/post-onboarding.webp"
-ogImage: "/assets/post-onboarding.jpg"
+authorOrg: "Dotnova"
+avatar: "/dotnova-site/assets/author-emily.webp"
+cover: "/dotnova-site/assets/post-onboarding.webp"
+ogImage: "/dotnova-site/assets/post-onboarding.jpg"
 ---
 A 12-person operations team managed to fully automate their onboarding process using AI agents, but the transformation was not primarily a technological one — it was architectural.
 

@@ -5,10 +5,10 @@ excerpt: "Agents that try to do it all often do nothing well. A strong argument 
 date: 2026-05-18
 author: "Ethan Caldwell"
 authorRole: "Content Strategist"
-authorOrg: "Parley"
-avatar: "/assets/author-ethan.webp"
-cover: "/assets/post-smaller-models.webp"
-ogImage: "/assets/post-smaller-models.jpg"
+authorOrg: "Dotnova"
+avatar: "/dotnova-site/assets/author-ethan.webp"
+cover: "/dotnova-site/assets/post-smaller-models.webp"
+ogImage: "/dotnova-site/assets/post-smaller-models.jpg"
 ---
 There is a persistent assumption in AI development that larger models inherently produce better results. While this is often true in benchmark settings, it breaks down in real-world systems.
 

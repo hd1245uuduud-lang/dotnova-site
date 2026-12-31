@@ -4,10 +4,10 @@ import Button from '../Button.astro';
 /** "Lead enrichment, before and after" — two stacked stat tables, the left
  *  one on the warm surface, the right one bare. */
 const rows = [
-  { label: 'Time per Lead', parley: '~40 sec', manual: '~18 min' },
-  { label: 'Tools touched', parley: '1 trigger', manual: '14' },
-  { label: 'Audit trail', parley: 'Full', manual: 'None' },
-  { label: 'Scales to nights & weekends', parley: 'Yes', manual: 'No' },
+  { label: 'Time per Lead', dotnova: '~40 sec', manual: '~18 min' },
+  { label: 'Tools touched', dotnova: '1 trigger', manual: '14' },
+  { label: 'Audit trail', dotnova: 'Full', manual: 'None' },
+  { label: 'Scales to nights & weekends', dotnova: 'Yes', manual: 'No' },
 ];
 ---
 <section class="fcomp">
@@ -18,20 +18,20 @@ const rows = [
     </div>
     <div class="fcomp__side">
       <p class="fcomp__lede">
-        The same job, run by a human or run by Parley. Same output, very
+        The same job, run by a human or run by Dotnova. Same output, very
         different math
       </p>
-      <Button href="/workflow-1" label="Open this workflow" variant="primary" />
+      <Button href="/dotnova-site/workflow-1" label="Open this workflow" variant="primary" />
     </div>
   </header>
 
   <div class="fcomp__cols">
-    <div class="fcol fcol--parley">
-      <h5 class="fcol__title">With Parley</h5>
+    <div class="fcol fcol--dotnova">
+      <h5 class="fcol__title">With Dotnova</h5>
       <p class="fcol__sub">One workflow, one trigger</p>
       <dl class="fcol__rows">
         {rows.map((r) => (
-          <div class="fcol__row"><dt>{r.label}</dt><dd><h5>{r.parley}</h5></dd></div>
+          <div class="fcol__row"><dt>{r.label}</dt><dd><h5>{r.dotnova}</h5></dd></div>
         ))}
       </dl>
     </div>
@@ -46,5 +46,5 @@ const rows = [
     </div>
   </div>
 
-  <img class="fcomp__mosaic" src="/assets/wf-mosaic.webp" alt="" loading="lazy" />
+  <img class="fcomp__mosaic" src="/dotnova-site/assets/wf-mosaic.webp" alt="" loading="lazy" />
 </section>

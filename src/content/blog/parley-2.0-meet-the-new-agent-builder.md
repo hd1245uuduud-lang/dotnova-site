@@ -1,14 +1,14 @@
 ---
-title: "Parley 2.0: Meet the New Agent Builder"
+title: "Dotnova 2.0: Meet the New Agent Builder"
 category: "Product Updates"
 excerpt: "Redesigned from scratch — faster setup, visual flow editor, and multi-agent support out of the box."
 date: 2026-05-18
 author: "Ethan Caldwell"
 authorRole: "Content Strategist"
-authorOrg: "Parley"
-avatar: "/assets/author-ethan.webp"
-cover: "/assets/post-parley-2.webp"
-ogImage: "/assets/post-parley-2.jpg"
+authorOrg: "Dotnova"
+avatar: "/dotnova-site/assets/author-ethan.webp"
+cover: "/dotnova-site/assets/post-dotnova-2.webp"
+ogImage: "/dotnova-site/assets/post-dotnova-2.jpg"
 ---
 The latest release introduces a more structured approach to building and managing agent workflows. While earlier versions focused on enabling quick setup of basic AI-driven processes, the system now supports more complex, production-oriented behavior patterns.
 

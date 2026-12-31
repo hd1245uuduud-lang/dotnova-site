@@ -13,8 +13,8 @@ import { file, glob } from 'astro/loaders';
  * blog cards that have no article behind them).
  */
 const blog = defineCollection({
-  /* Astro slugifies ids, which would turn "parley-2.0-..." into
-     "parley-20-...". Framer's URL keeps the dot, so keep the filename. */
+  /* Astro slugifies ids, which would turn "dotnova-2.0-..." into
+     "dotnova-20-...". Framer's URL keeps the dot, so keep the filename. */
   loader: glob({
     pattern: '**/*.md',
     base: './src/content/blog',

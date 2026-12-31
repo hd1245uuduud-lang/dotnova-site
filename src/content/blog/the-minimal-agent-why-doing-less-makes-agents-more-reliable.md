@@ -5,10 +5,10 @@ excerpt: "Agents that try to do everything fail unpredictably. A case for narrow
 date: 2026-06-09
 author: "Ethan Caldwell"
 authorRole: "Content Strategist"
-authorOrg: "Parley"
-avatar: "/assets/author-marcus.webp"
-cover: "/assets/post-minimal-agent.webp"
-ogImage: "/assets/post-minimal-agent.jpg"
+authorOrg: "Dotnova"
+avatar: "/dotnova-site/assets/author-marcus.webp"
+cover: "/dotnova-site/assets/post-minimal-agent.webp"
+ogImage: "/dotnova-site/assets/post-minimal-agent.jpg"
 ---
 There's a temptation, when building AI agents, to give them everything. Every tool, every permission, every possible path to a solution. It feels responsible — like you're setting them up to succeed. In practice, it's how you set them up to fail in ways you can't predict.
 
@@ -17,7 +17,7 @@ The most reliable agents we've seen aren't the most capable ones. They're the mo
 #### The Everything Agent Problem
 
 When an agent has access to ten tools, it has to decide which one to use at every step. When it has access to three, the decision space collapses — and so does the surface area for error.
-Teams building on Parley consistently report the same pattern. Agents with broad permissions tend to:
+Teams building on Dotnova consistently report the same pattern. Agents with broad permissions tend to:
 
 - Produce inconsistent outputs across similar inputs
 - Require significantly more human oversight
@@ -46,7 +46,7 @@ Think of it like hiring a specialist versus a generalist for a critical task. Th
 | User trust after error | Recoverable | Often permanent damage |
 | Ideal for | Production, critical flows | Exploration, prototyping |
 
-#### How We Think About It at Parley
+#### How We Think About It at Dotnova
 
 When teams come to us to design their first agent, we ask them to start with one sentence: what is the one thing this agent is responsible for?
 

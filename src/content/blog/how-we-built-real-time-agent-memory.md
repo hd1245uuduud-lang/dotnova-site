@@ -1,14 +1,14 @@
 ---
 title: "Building Real-Time Agent Memory"
 category: "Engineering"
-excerpt: "The architecture behind Parley's persistent memory layer \u2014 tradeoffs, failures, and what we landed on."
+excerpt: "The architecture behind Dotnova's persistent memory layer \u2014 tradeoffs, failures, and what we landed on."
 date: 2026-05-28
 author: "Emily Osei"
 authorRole: "Senior Technical Writer"
-authorOrg: "Parley"
-avatar: "/assets/author-emily.webp"
-cover: "/assets/post-agent-memory.webp"
-ogImage: "/assets/post-agent-memory.jpg"
+authorOrg: "Dotnova"
+avatar: "/dotnova-site/assets/author-emily.webp"
+cover: "/dotnova-site/assets/post-agent-memory.webp"
+ogImage: "/dotnova-site/assets/post-agent-memory.jpg"
 ---
 Agent memory is often misunderstood as a storage problem. In reality, it is an attention problem: what should the system choose to remember, and when should it retrieve that information?
 

@@ -1,22 +1,22 @@
 ---
 import Bare from '../layouts/Bare.astro';
 const avatars = [
-  '/assets/waitlist-avatar-1.webp',
-  '/assets/waitlist-avatar-2.webp',
-  '/assets/waitlist-avatar-3.webp',
+  '/dotnova-site/assets/waitlist-avatar-1.webp',
+  '/dotnova-site/assets/waitlist-avatar-2.webp',
+  '/dotnova-site/assets/waitlist-avatar-3.webp',
 ];
 const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
 ---
 <Bare
-  title="AI Startup Waitlist Page Template | Parley"
-  description="A focused waitlist page for AI agents, SaaS launches, and automation products, included with the Parley Astro template."
+  title="AI Startup Waitlist Page Template | Dotnova"
+  description="A focused waitlist page for AI agents, SaaS launches, and automation products, included with the Dotnova Astro template."
   path="/waitlist"
   schema={false}
 >
   <div class="wl">
     <div class="wl__left">
-      <a class="wl__brand" href="/" aria-label="Parley">
-        <img src="/assets/parley-logo.webp" alt="Parley" width="78" height="26" />
+      <a class="wl__brand" href="/dotnova-site/" aria-label="Dotnova">
+        <img src="/dotnova-site/assets/dotnova-logo.webp" alt="Dotnova" width="78" height="26" />
       </a>
 
       <div class="wl__main">
@@ -46,13 +46,13 @@ const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
       </div>
 
       <footer class="wl__footer">
-        <p>© 2026 Parley. For AI agent template</p>
-        <p><a href="/terms-conditions">Terms&amp;Conditions</a></p>
+        <p>© 2026 Dotnova. For free agentic AI</p>
+        <p><a href="/dotnova-site/terms-conditions">Terms&amp;Conditions</a></p>
       </footer>
     </div>
 
     <div class="wl__right">
-      <img src="/assets/waitlist-app.webp" alt="Parley AI agent Astro template interface preview" />
+      <img src="/dotnova-site/assets/waitlist-app.webp" alt="Dotnova AI agent Astro template interface preview" />
     </div>
   </div>
 </Bare>

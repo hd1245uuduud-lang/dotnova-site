@@ -13,15 +13,15 @@ export async function getStaticPaths() {
 const { w } = Astro.props as { w: Workflow };
 const meta: Record<string, { title: string; desc: string }> = {
   'workflow-1': {
-    title: 'Workflow Detail Page Template | Parley',
-    desc: 'A detailed workflow page for presenting AI agent use cases and automation flows in the Parley Astro template.',
+    title: 'Workflow Detail Page Template | Dotnova',
+    desc: 'A detailed workflow page for presenting AI agent use cases and automation flows in the Dotnova Astro template.',
   },
   'workflow-2': {
-    title: 'AI Workflow Use Case Template | Parley',
+    title: 'AI Workflow Use Case Template | Dotnova',
     desc: 'A workflow detail page template for AI agent use cases, automation stories, and SaaS product pages.',
   },
   'workflow-3': {
-    title: 'Automation Workflow Page Template | Parley',
+    title: 'Automation Workflow Page Template | Dotnova',
     desc: 'A polished workflow page for AI automation products and agentic SaaS templates built with Astro.',
   },
 };
@@ -36,13 +36,13 @@ const brandLogo = logos.find((l) => l.slug === w.brand.toLowerCase());
     <h1 class="wdhero__title">{w.title}</h1>
     <p class="wdhero__lede">{w.lede}</p>
     <div class="wdhero__actions">
-      <Button href="/contact" label="Try this workflow" variant="primary" />
+      <Button href="/dotnova-site/contact" label="Try this workflow" variant="primary" />
       <p class="wdhero__by">
         Created by
         <span class="wdhero__chip">
-          <img src="/assets/parley-logo.webp" alt="" width="52" height="17" />
+          <img src="/dotnova-site/assets/dotnova-logo.webp" alt="" width="52" height="17" />
         </span>
-        Parley Team
+        Dotnova Team
       </p>
     </div>
   </header>

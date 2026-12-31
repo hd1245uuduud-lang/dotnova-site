@@ -18,7 +18,7 @@ export interface Props {
 }
 const { title, description, path, ogImage, schema: withSchema = true } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
-const card = new URL(ogImage ?? '/assets/og-image.jpg', Astro.site).href;
+const card = new URL(ogImage ?? '/dotnova-site/assets/og-image.jpg', Astro.site).href;
 ---
 <meta charset="UTF-8" />
 <meta name="generator" content={Astro.generator} />
@@ -29,7 +29,7 @@ const card = new URL(ogImage ?? '/assets/og-image.jpg', Astro.site).href;
 <link rel="canonical" href={canonical} />
 
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Parley" />
+<meta property="og:site_name" content="Dotnova" />
 <meta property="og:url" content={canonical} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
@@ -39,7 +39,7 @@ const card = new URL(ogImage ?? '/assets/og-image.jpg', Astro.site).href;
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={card} />
 
-<link rel="icon" href="/assets/favicon.png" />
-<link rel="apple-touch-icon" href="/assets/favicon.png" />
+<link rel="icon" href="/dotnova-site/assets/favicon.png" />
+<link rel="apple-touch-icon" href="/dotnova-site/assets/favicon.png" />
 
 {withSchema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}

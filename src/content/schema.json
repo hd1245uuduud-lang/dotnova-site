@@ -2,33 +2,33 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Parley",
-    "url": "https://parley.startfrom.co",
-    "logo": "https://parley.startfrom.co/assets/favicon.png",
-    "description": "Parley is an AI agent Astro template for SaaS startups, automation products, and agent-led workflow tools."
+    "name": "Dotnova",
+    "url": "https://hd1245uuduud-lang.github.io/dotnova-site",
+    "logo": "https://hd1245uuduud-lang.github.io/dotnova-site/assets/favicon.png",
+    "description": "Dotnova is an AI agent Astro template for SaaS startups, automation products, and agent-led workflow tools."
   },
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Parley AI Agent Astro Template",
-    "url": "https://parley.startfrom.co",
+    "name": "Dotnova AI Agent Astro Template",
+    "url": "https://hd1245uuduud-lang.github.io/dotnova-site",
     "description": "A polished Astro template for AI agent startups, SaaS teams, and automation products."
   },
   {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "Parley - AI Agent Astro Template",
+    "name": "Dotnova - AI Agent Astro Template",
     "brand": {
       "@type": "Brand",
-      "name": "Parley"
+      "name": "Dotnova"
     },
     "category": "Astro template",
     "description": "An Astro website template for AI agent startups with pages for workflows, pricing, blog content, waitlists, and customer conversion.",
-    "url": "https://parley.startfrom.co",
-    "image": "https://parley.startfrom.co/assets/og-image.jpg",
+    "url": "https://hd1245uuduud-lang.github.io/dotnova-site",
+    "image": "https://hd1245uuduud-lang.github.io/dotnova-site/assets/og-image.jpg",
     "offers": {
       "@type": "Offer",
-      "url": "https://startfrom.co/templates/parley",
+      "url": "https://startfrom.co/templates/dotnova",
       "price": "0.00",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock"
@@ -40,18 +40,18 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What is Parley?",
+        "name": "What is Dotnova?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Parley is an Astro website template for AI agent startups, SaaS teams, automation products, and workflow-focused software."
+          "text": "Dotnova is an Astro website template for AI agent startups, SaaS teams, automation products, and workflow-focused software."
         }
       },
       {
         "@type": "Question",
-        "name": "Who is the Parley template for?",
+        "name": "Who is the Dotnova template for?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Parley is designed for founders, product teams, and agencies building websites for AI agents, automation platforms, and SaaS products."
+          "text": "Dotnova is designed for founders, product teams, and agencies building websites for AI agents, automation platforms, and SaaS products."
         }
       },
       {
