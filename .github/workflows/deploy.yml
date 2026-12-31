@@ -20,6 +20,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
       - name: Rebrand Parley structure to Dotnova and add pages
         run: node scripts/rebrand.mjs && node scripts/pages.mjs
       - name: Commit rebrand if changed
@@ -31,10 +32,12 @@ jobs:
             git commit -m "Rebrand Parley structure to Dotnova [skip ci]"
             git push
           fi
-      - name: Build with Astro
-        uses: withastro/action@v3
+      - name: Install and build with Astro
+        run: npm ci && npm run build
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          node-version: 22
+          path: dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
