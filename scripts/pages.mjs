@@ -18,3 +18,8 @@ for (const [slug, title, part] of [['about','About Dotnova','about'],['vision','
     console.log('created page', file);
   }
 }
+
+import { copyFileSync } from 'node:fs';
+for (const [from, to] of [['parley-logo.webp','dotnova-logo.webp'],['parleys-plan.webp','dotnovas-plan.webp'],['post-parley-2.webp','post-dotnova-2.webp']]) {
+  try { copyFileSync('public/assets/' + from, 'public/assets/' + to); console.log('copied', to); } catch (e) { console.log('copy skipped', from, e.message); }
+}
