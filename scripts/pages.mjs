@@ -2,7 +2,9 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 const sec = 'src/components/sections/DotnovaSections.astro';
 let s = readFileSync(sec, 'utf8');
-const fixed = s.replace('subject=Pxuv">team@dotnova.cv</a>.</p></section>', 'subject=Pxuv">team@dotnova.cv</a>.</p></section></>}');
+let fixed = s.replace('subject=Pxuv">team@dotnova.cv</a>.</p></section>', 'subject=Pxuv">team@dotnova.cv</a>.</p></section></>}');
+fixed = fixed.replace('{show(\'iveli\') && <><section', '{show(\'iveli\') && <Fragment><section');
+fixed = fixed.replace('</section></>}', '</section></Fragment>}');
 if (fixed !== s) { writeFileSync(sec, fixed); console.log('fixed fragment'); }
 for (const [slug, title, part] of [['about','About Dotnova','about'],['vision','Vision — Dotnova','vision'],['sectors','30 sectors — Dotnova','sectors'],['iveli','Iveli Beta — Dotnova flagship','iveli'],['roadmap','Roadmap — Dotnova','roadmap']]) {
   const file = 'src/pages/' + slug + '.astro';
