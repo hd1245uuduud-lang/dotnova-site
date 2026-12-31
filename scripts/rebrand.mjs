@@ -10,7 +10,6 @@ function swap(s) {
     .replaceAll('Hire Dotnova', 'Try Iveli Beta')
     .replace(/The AI agent for support teams/g, 'Free agentic AI for every sector')
     .replace(/The AI agent that works/g, 'Free agentic AI for every sector')
-    .replace(/AI Agent Astro Template for SaaS Startups/g, 'Free agentic AI for every sector')
     .replace(/[A-Za-z0-9._%+-]+@(parley|startfrom)\.[A-Za-z.]+/g, 'team@dotnova.cv')
     .replaceAll('hello@dotnova.cv', 'team@dotnova.cv')
     .replaceAll('parley.startfrom.co', 'dotnova.cv')
@@ -18,11 +17,10 @@ function swap(s) {
     .replaceAll('Parley', 'Dotnova')
     .replaceAll('PARLEY', 'DOTNOVA')
     .replace(/\bparley\b/g, 'dotnova')
-    // Site is served from the dotnova.cv root.
     .replaceAll('/dotnova-site/assets/', '/assets/')
     .replaceAll('href="/dotnova-site/', 'href="/')
     .replaceAll('src="/dotnova-site/', 'src="/')
-    .replaceAll("'/dotnova-site/", "'/");
+    .replace(/<img[^>]*dotnova-logo\.webp[^>]*\/>/g, '<span style="font-weight:800;font-size:1.35rem;letter-spacing:-.02em">Dotnova</span>');
 }
 function walk(dir) {
   for (const name of readdirSync(dir)) {
@@ -60,6 +58,6 @@ try {
   };
   visit(data);
   const out = JSON.stringify(data, null, 2) + '\n';
-  if (out !== readFileSync(file, 'utf8')) { writeFileSync(file, out); changed++; console.log('nav updated'); }
+  if (out !== readFileSync(file, 'utf8')) { writeFileSync(file, out); changed++; }
 } catch (e) { console.log('nav update skipped:', e.message); }
 console.log('rebrand complete, files changed:', changed);
