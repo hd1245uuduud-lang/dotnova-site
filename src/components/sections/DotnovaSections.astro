@@ -41,10 +41,10 @@ const blurbs: Record<string,string> = {
   <div><p class="dn-eyebrow light">Flagship · Beta</p><h2>Iveli Beta</h2>
   <p>Iveli is where the Dotnova vision comes together first: a free agentic assistant that can chat, browse, research, write, plan and help you get things done — while keeping you in control of every important step.</p>
   <p>It is a beta, and we will say so plainly. Things will improve in the open, shaped by the people who use it.</p>
-  <a class="dn-btn" href="mailto:team@dotnova.cv?subject=Iveli%20Beta">Ask about Iveli Beta →</a></div>
+  <a class="dn-btn" href="mailto:pxuv@dotnova.cv?subject=Iveli%20Beta">Ask about Iveli Beta →</a></div>
   <ul><li>Chat with context, not just prompts</li><li>Browse and research with sources shown</li><li>Draft, edit and organise your work</li><li>Plan tasks and follow through, step by step</li></ul>
 </section>}
-{show('iveli') && <section class="dn-sec dn-split"><div class="dn-reveal"><p class="dn-eyebrow">Also from Dotnova</p><h2>Pxuv</h2></div><p class="dn-lede dn-reveal">Pxuv is part of the Dotnova family and is in development. We would rather show you something real than promise something vague. For early news, write to <a href="mailto:team@dotnova.cv?subject=Pxuv">team@dotnova.cv</a>.</p></section>}
+{show('iveli') && <section class="dn-sec dn-split"><div class="dn-reveal"><p class="dn-eyebrow">Also from Dotnova</p><h2>Pxuv</h2></div><p class="dn-lede dn-reveal">Pxuv is part of the Dotnova family and is in development. We would rather show you something real than promise something vague. For early news, write to <a href="mailto:pxuv@dotnova.cv?subject=Pxuv">pxuv@dotnova.cv</a>.</p></section>}
 {show('roadmap') && <section id="roadmap" class="dn-sec">
   <p class="dn-eyebrow dn-reveal">Roadmap</p><h2 class="dn-reveal">Where we are going</h2>
   <ol class="dn-road">
@@ -56,12 +56,12 @@ const blurbs: Record<string,string> = {
   </ol>
 </section>}
 {show('contact') && <section id="contact" class="dn-contact dn-reveal">
-  <div><p class="dn-eyebrow">Contact</p><h2>Help us build it well.</h2><p>Tell us what you are trying to do, where tools let you down, or what Dotnova should make next. We read every message.</p><a class="dn-mail" href="mailto:team@dotnova.cv">team@dotnova.cv</a></div>
-  <form id="dnForm"><label>Your name<input name="name" autocomplete="name" placeholder="Your name" /></label><label>Topic<select name="topic"><option>Iveli Beta</option><option>Pxuv</option><option>A sector idea</option><option>Partnership</option><option>Something else</option></select></label><label>Message<textarea name="message" rows="4" placeholder="What are you trying to do?"></textarea></label><button class="dn-btn dark" type="submit">Write to Dotnova →</button><small>Opens your email app, addressed to team@dotnova.cv.</small></form>
+  <div><p class="dn-eyebrow">Contact</p><h2>Help us build it well.</h2><p>Tell us what you are trying to do, where tools let you down, or what Dotnova should make next. We read every message.</p><a class="dn-mail" href="mailto:pxuv@dotnova.cv">pxuv@dotnova.cv</a></div>
+  <form id="dnForm"><label>Your name<input name="name" autocomplete="name" placeholder="Your name" /></label><label>Topic<select name="topic"><option>Iveli Beta</option><option>Pxuv</option><option>A sector idea</option><option>Partnership</option><option>Something else</option></select></label><label>Message<textarea name="message" rows="4" placeholder="What are you trying to do?"></textarea></label><button class="dn-btn dark" type="submit">Write to Dotnova →</button><small>Opens your email app, addressed to pxuv@dotnova.cv.</small></form>
 </section>}
 </div>
 <script is:inline>
-(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});document.querySelectorAll('.dn-reveal').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el);});var f=document.getElementById('dnForm');if(f)f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);location.href='mailto:team@dotnova.cv?subject='+encodeURIComponent(d.get('topic')+' — Dotnova')+'&body='+encodeURIComponent('Hello Dotnova team,\n\n'+d.get('message')+'\n\n— '+d.get('name'));});})();
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});document.querySelectorAll('.dn-reveal').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el);});var f=document.getElementById('dnForm');if(f)f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);location.href='mailto:pxuv@dotnova.cv?subject='+encodeURIComponent(d.get('topic')+' — Dotnova')+'&body='+encodeURIComponent('Hello Dotnova team,\n\n'+d.get('message')+'\n\n— '+d.get('name'));});})();
 </script>
 <style>
 .dn{--ink:#0b1020;--muted:#52607a;--line:#dfe5f2;--blue:#2447f9;--violet:#7c3aed;--lime:#c8f169;color:var(--ink)}
